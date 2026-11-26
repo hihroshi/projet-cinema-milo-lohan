@@ -13,7 +13,7 @@
 header {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  background-color: var(--color1);
+  background-color: #151822;
   color: white;
   align-items: center;
   gap: 20px;
@@ -43,7 +43,8 @@ header {
   }
 }
 body {
-  background-color: var(--background);
+  background-color: #0f1117;
+  color: #f2f2f2;
 }
 #page-descriptive {
   display: flex;
@@ -54,6 +55,7 @@ body {
   img {
     width: 94vw;
     height: 150vw;
+    border-radius: 5px;
   }
   dl {
     display: flex;
@@ -62,10 +64,14 @@ body {
   }
   dt {
     font-weight: 800;
-    font-size: 20px;
+    font-size: 18px;
+    color: #a8afbf;
+    font-family: "Bebas Neue", sans-serif;
   }
   dd {
     font-size: 18px;
     line-height: 1.4;
+    font-family: "inter", sans-serif;
+    color: #f2f2f2;
   }
 }
