@@ -1,18 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="stylesheet" href="movie.css" />
     <script src="movie.js" defer></script>
-    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>La Salle Obscure</title>
   </head>
   <body>
     <header>
       <div class="header-gauche">
-        <img src="image/icone-menu.png" alt="menu" class="icone-menu" />
+        <a href="index.html"
+          ><img src="image/accueil.png" alt="menu" class="icone-accueil"
+        /></a>
       </div>
-      <h1>Nom du site</h1>
+      <h1>La Salle Obscure</h1>
       <div class="header-droite">
         <a href="search.html">
           <img
@@ -25,8 +34,8 @@
     </header>
     <main id="page-descriptive">
       <img id="poster" alt="" />
-      <h1 id="title"></h1>
       <dl id="infos">
+        <h2 id="title"></h2>
         <dt>Distribution</dt>
         <dd id="actors"></dd>
         <dt>Synopsis</dt>
@@ -35,5 +44,17 @@
         <dd id="genre"></dd>
       </dl>
     </main>
+    <footer>
+      <p class="footer-nom">La Salle Obscure</p>
+      <nav aria-label="Navigation du pied de page">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="search.html">Recherche</a></li>
+        </ul>
+      </nav>
+      <p class="footer-credits">
+        Données fournies par <a href="https://www.omdbapi.com/">OMDb</a> · 2026
+      </p>
+    </footer>
   </body>
 </html>
