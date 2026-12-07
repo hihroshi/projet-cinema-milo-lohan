@@ -37,7 +37,7 @@ class Film {
       const article = document.createElement("a");
       const img = document.createElement("img");
       const title = document.createElement("h2");
-      article.href = "movie.html";
+      article.href = `movie.html?id=${movie.imdbID}`;
       img.src = posters[i];
       title.textContent = movie.Title;
       this.container.appendChild(article);
