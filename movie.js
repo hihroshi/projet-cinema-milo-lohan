@@ -15,6 +15,11 @@ class Presentation {
     return this.image(affiche);
   }
   image(element) {
+    const poster = document.getElementById("poster");
+    poster.addEventListener("error", () => {
+      poster.src = "./image/placeholder.png";
+    });
+    poster.src = element.Poster;
     document.getElementById("poster").src = element.Poster;
     document.getElementById("title").textContent = element.Title;
     document.getElementById("actors").textContent = element.Actors;
