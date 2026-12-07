@@ -20,6 +20,7 @@ class Presentation {
       poster.src = "./image/placeholder.png";
     });
     poster.src = element.Poster;
+    document.getElementById("poster").src = element.Poster;
     document.getElementById("title").textContent = element.Title;
     document.getElementById("actors").textContent = element.Actors;
     document.getElementById("plot").textContent = element.Plot;
