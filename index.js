@@ -8,9 +8,8 @@ class Film {
       `https://www.omdbapi.com/?apikey=c80d326a&i=${this.id}`,
     );
     const affiche = await afficher.json();
-    console.log(affiche);
+
     return this.image(affiche);
-    /*affiche.Search.forEach((Element) => this.image(Element));*/ //pour les films avec s= donc pour les recherches plus  tard
   }
   async image(element) {
     const posters =
@@ -21,14 +20,19 @@ class Film {
     const img = document.createElement("img");
     const title = document.createElement("h2");
     const plot = document.createElement("p");
+    const plus = document.createElement("p");
     article.href = `movie.html?id=${this.id}`;
     img.src = posters;
+    img.alt = `Affiche de ${element.Title}`;
     title.textContent = element.Title;
     plot.textContent = element.Plot;
+    plus.textContent = "En savoir plus";
+    plus.className = "plus";
     this.container.appendChild(article);
     article.appendChild(img);
     article.appendChild(title);
     article.appendChild(plot);
+    article.appendChild(plus);
   }
   imageExists(url) {
     return new Promise((resolve) => {

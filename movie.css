@@ -87,6 +87,12 @@ body {
     border-radius: 5px;
     box-shadow: 5px 5px 5px var(--contrast2);
   }
+  h2 {
+    font-size: 30px;
+    color: var(--texte-secondaire);
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 0.05rem;
+  }
   dl {
     display: flex;
     flex-direction: column;
@@ -152,10 +158,12 @@ footer a:focus-visible {
     display: grid;
     grid-template-columns: 1fr auto;
     padding: 0px 40px 0px 40px;
+    align-items: start;
     img {
       width: 33vw;
       height: 50vw;
     }
+
     #infos {
       grid-column: 2;
     }
